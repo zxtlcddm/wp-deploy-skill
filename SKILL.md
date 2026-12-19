@@ -68,7 +68,7 @@ the web domain (mm-standard template + FastCGI cache), the database with the
 naming rule above, Let's Encrypt + forced HTTPS, WordPress core, Blocksy +
 child theme, the 10 standard plugins, Redis object cache, the CF7 no-mail
 mu-plugin, and permalinks — then runs its own acceptance (homepage 200 /
-security headers / blocksy-child active / 10 plugins present / Redis
+security headers / blocksy-child active / 8 plugins + chatbot present / Redis
 connected). A non-zero exit means a gate failed: read its output, fix the
 cause, re-run — do not paper over a failed gate. `--verify` re-runs only the
 acceptance checks without changing the site.
@@ -100,7 +100,7 @@ acceptance checks without changing the site.
    `v-fork-plugin-package` tooling / the quick-install "standard package"
    option. Otherwise download the latest release tar from
    `z-dm826/wp-standard-package`, unpack the 12 zips, install with WP-CLI:
-   `wp plugin install <zip> --activate` for the 10 plugins,
+   `wp plugin install <zip> --activate` for the 8 package plugins + chatbot,
    `wp theme install blocksy.zip` and the child theme zip, then
    `wp theme activate blocksy-child`.
 7. Seeded defaults (part of the standard, not optional):
