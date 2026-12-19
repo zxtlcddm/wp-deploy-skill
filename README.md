@@ -13,7 +13,7 @@ before it may be reported as done.
 
 - `SKILL.md` — the deploy playbook
 - `references/standard-package.md` — the 12-item standard package
-  (10 plugins + Blocksy + Blocksy Child) and its rules
+  (8 plugins + Blocksy + Blocksy Child; chatbot separate) and its rules
 - `references/verify-checklist.md` — acceptance checklist
 
 **Use it:** clone this repo into your agent's skills directory as
